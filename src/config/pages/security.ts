@@ -59,7 +59,7 @@ export const privacy = {
         title: "Encrypted",
         number: "",
         rows: [
-          { label: "Call recording · Maya", status: "Locked", tone: "ink" as StatusTone },
+          { label: "Call recording · Ananya", status: "Locked", tone: "ink" as StatusTone },
           { label: "Insurance details", status: "Locked", tone: "ink" as StatusTone },
           { label: "Visit notes", status: "Locked", tone: "ink" as StatusTone },
         ],

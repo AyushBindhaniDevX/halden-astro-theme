@@ -12,7 +12,7 @@ import MobileMenu from "./MobileMenu.astro";
  * Like Framer, it slides away while scrolling down and comes back on any scroll up (320ms).
  */
 const pathname = Astro.url.pathname;
-const { main, pages, pagesLabel } = siteConfig.nav;
+const { main } = siteConfig.nav;
 const link =
   "relative flex min-h-11 items-center rounded-xl px-3 text-nav text-ink transition-colors duration-200 hover:text-brand aria-[current=page]:text-brand";
 ---
@@ -27,43 +27,6 @@ const link =
     <!-- Desktop navigation (1024px and up), centred -->
     <nav aria-label="Main" class="absolute left-1/2 hidden -translate-x-1/2 lg:block">
       <ul class="flex items-center gap-1">
-        <li class="relative" data-dropdown>
-          <button type="button" class={cn(link, "gap-1.5 text-ink-2")} aria-expanded="false" aria-controls="pages-menu" data-dropdown-toggle>
-            {pagesLabel}
-            <svg class="size-3.5 transition-transform duration-300 ease-out-expo [[aria-expanded=true]>&]:rotate-180" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true">
-              <path d="M12.63 4.667 7 10.296 1.37 4.667l.83-.829L7 8.645l4.8-4.8.83.822Z"></path>
-            </svg>
-          </button>
-          <div
-            id="pages-menu"
-            data-dropdown-panel
-            class="invisible absolute top-full left-1/2 mt-2 w-[440px] -translate-x-1/2 translate-y-2 scale-[0.98] rounded-panel border border-line bg-surface p-2 opacity-0 shadow-lift transition-[opacity,translate,scale,visibility] duration-300 ease-out-expo data-[open]:visible data-[open]:translate-y-0 data-[open]:scale-100 data-[open]:opacity-100"
-          >
-            <ul class="grid grid-cols-2 gap-0.5">
-              {
-                pages.map((page) => (
-                  <li>
-                    <a
-                      href={page.href}
-                      aria-current={isActivePath(pathname, page.href) && page.href !== "/404" ? "page" : undefined}
-                      class="group/item flex min-h-11 items-center justify-between rounded-chip px-3 text-[15px] text-ink transition-colors duration-200 hover:bg-sky-tint aria-[current=page]:text-brand"
-                    >
-                      {page.label}
-                      <svg
-                        class="size-3.5 -translate-x-1 text-brand opacity-0 transition-[opacity,translate] duration-300 ease-out-expo group-hover/item:translate-x-0 group-hover/item:opacity-100"
-                        viewBox="0 0 14 14"
-                        fill="none"
-                        aria-hidden="true"
-                      >
-                        <path d="M3 7h8m0 0L7.5 3.5M11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-                      </svg>
-                    </a>
-                  </li>
-                ))
-              }
-            </ul>
-          </div>
-        </li>
         {
           main.map((item) => (
             <li>

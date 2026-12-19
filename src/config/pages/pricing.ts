@@ -60,19 +60,19 @@ export const plans = {
   items: [
     {
       name: "Starter",
-      price: "$399",
+      price: "₹4,999",
       period: "/ month",
-      description: "For single-location practices getting started.",
+      description: "For single-location practices and coaching centers getting started.",
       cta: { label: "Book a demo", href: siteConfig.cta.href },
-      features: ["Calls answered 24/7", "Booking into your EHR", "English + Spanish", "Call recordings and transcripts", "Email support"],
+      features: ["Calls answered 24/7", "Booking into your calendar", "English + Hindi", "Call recordings and transcripts", "Email support"],
     },
     {
       name: "Growth",
-      price: "$799",
+      price: "₹9,999",
       period: "/ month",
       badge: "Most popular",
       featured: true,
-      description: "For busy clinics that want every channel covered.",
+      description: "For busy hospitals, clinics and centers that want every channel covered.",
       cta: { label: "Book a demo", href: siteConfig.cta.href },
       features: [
         "Everything in Starter",
@@ -108,10 +108,10 @@ export const compare = {
   intro: { title: "Features", text: "Everything you get, side by side." },
   /** Column headers. `featured` gets the blue column and the primary button. */
   plans: [
-    { name: "Starter", price: "$399", note: "per location / month", cta: { label: "Book a demo", href: siteConfig.cta.href } },
+    { name: "Starter", price: "₹4,999", note: "per location / month", cta: { label: "Book a demo", href: siteConfig.cta.href } },
     {
       name: "Growth",
-      price: "$799",
+      price: "₹9,999",
       note: "per location / month",
       badge: "Popular",
       featured: true,

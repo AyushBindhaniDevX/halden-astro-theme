@@ -103,7 +103,7 @@ export const history = {
     {
       year: "2024",
       title: "First teams go live",
-      text: "Brightwater Dermatology switched on Nirvana and cut voicemail to zero in its very first week.",
+      text: "Aarogya Skin Clinic switched on Nirvana and cut voicemail to zero in its very first week.",
       progress: 3 / 7,
     },
     {
@@ -135,21 +135,21 @@ export const history = {
 
 /** Clinic names shown as coloured tiles (sample names – replace with your customers). */
 export const trustedBy = {
-  eyebrow: { label: "Trusted by clinic teams", icon: eyebrowIcons.hourglass, tone: "sky" as const },
+  eyebrow: { label: "Trusted by teams across India", icon: eyebrowIcons.hourglass, tone: "sky" as const },
   /** `dark` = navy text for the darker blue tiles. */
   clinics: [
-    { name: "Brightwater", bg: "#f2f8de" },
-    { name: "Northside Ortho", bg: "#eff5fe" },
-    { name: "Sunrise Pediatrics", bg: "#c5eeec" },
-    { name: "Cedar Family", bg: "#d1c3fb" },
-    { name: "Lumen Health", bg: "#7baff9", dark: true },
-    { name: "Oakview Dental", bg: "#f2f8de" },
-    { name: "Harbor Women’s", bg: "#7baff9", dark: true },
-    { name: "Riverbend Care", bg: "#d1c3fb" },
-    { name: "Summit Derm", bg: "#c3dffe" },
-    { name: "Bayline Clinics", bg: "#ffffff" },
-    { name: "Elm Street PT", bg: "#f1f2f4" },
-    { name: "Clearview Eye", bg: "#c5eeec" },
+    { name: "Aarogya", bg: "#f2f8de" },
+    { name: "Deccan Ortho", bg: "#eff5fe" },
+    { name: "Asha Pediatrics", bg: "#c5eeec" },
+    { name: "Shanti Clinic", bg: "#d1c3fb" },
+    { name: "Kiran Hospitals", bg: "#7baff9", dark: true },
+    { name: "Surya Dental", bg: "#f2f8de" },
+    { name: "Nari Wellness", bg: "#7baff9", dark: true },
+    { name: "Narmada Care", bg: "#d1c3fb" },
+    { name: "Shree Skin Care", bg: "#c3dffe" },
+    { name: "Sahyadri Clinics", bg: "#ffffff" },
+    { name: "Indiranagar Coaching", bg: "#f1f2f4" },
+    { name: "Netra Eye Care", bg: "#c5eeec" },
   ],
 };
 

@@ -98,9 +98,9 @@ export const howItWorks = {
     listTitle: "Conversations right now",
     listCount: "3 active · 0 on hold",
     conversations: [
-      { title: "Call · Maya R.", detail: "Wants to reschedule", status: "Answering", avatar: img("avatar-maya.png") },
-      { title: "Text · Daniel K.", detail: "New patient question", status: "Replied", avatar: img("avatar-daniel.png") },
-      { title: "Web chat · Ana L.", detail: "Saturday hours?", status: "Answered", avatar: img("avatar-ana.png") },
+      { title: "Call · Ananya R.", detail: "Wants to reschedule", status: "Answering", avatar: img("avatar-maya.png") },
+      { title: "Text · Rohan K.", detail: "New inquiry", status: "Replied", avatar: img("avatar-daniel.png") },
+      { title: "Web chat · Meera L.", detail: "Saturday hours?", status: "Answered", avatar: img("avatar-ana.png") },
     ],
   },
 
@@ -108,38 +108,38 @@ export const howItWorks = {
   schedule: {
     calendarTitle: "Dr. Patel · Week of Nov 16",
     calendarAvatar: img("avatar-dr-patel-sm.jpg"),
-    synced: "EHR synced",
+    synced: "System synced",
     days: ["Mon", "Tue", "Wed", "Thu", "Fri"],
     times: ["9:00", "9:30", "10:00", "10:30", "11:00"],
-    /** One string per day, one letter per time: "-" taken, "o" open, "x" booked by Halden. */
+    /** One string per day, one letter per time: "-" taken, "o" open, "x" booked by Nirvana. */
     slots: ["-o--o", "o--o-", "--o--", "-o-xo", "o--o-"],
     quote: "“Thursday morning works for me.”",
     quoteAvatar: img("avatar-maya-2.jpg"),
     booking: {
-      title: "Maya R. · Follow-up visit",
+      title: "Ananya R. · Follow-up visit",
       detail: "Thu, Nov 19 · 10:30 AM · Dr. Patel",
       status: "Booked",
       avatar: img("avatar-maya-2.jpg"),
     },
-    confirmation: "Confirmation text sent to (415) ··· 0192",
+    confirmation: "Confirmation text sent to +91 98201 ··· 42",
   },
 
   /** 03 Verify – coverage check card. */
   verify: {
-    patient: "Daniel K. · New patient",
-    plan: "Aetna PPO · Member ID ···· 4821",
+    patient: "Rohan K. · New patient",
+    plan: "Star Health · Member ID ···· 4821",
     avatar: img("avatar-daniel-2.jpg"),
     status: "Verified",
     rows: [
       { label: "Eligibility", value: "Active" },
-      { label: "Specialist copay", value: "$35" },
-      { label: "Deductible met", value: "$1,240 / $1,500" },
+      { label: "Consultation fee", value: "₹500" },
+      { label: "Coverage used", value: "₹24,000 / ₹50,000" },
       { label: "Prior authorization", value: "Not required" },
-      { label: "Referral on file", value: "Received via eFax" },
+      { label: "Referral on file", value: "Received online" },
     ],
     timer: "Checked in 8 seconds",
-    api: { label: "Payer API", status: "200 OK" },
-    note: "Copay shared with patient by text",
+    api: { label: "Insurer API", status: "200 OK" },
+    note: "Fee shared with caller by SMS",
   },
 
   /** 04 Follow up – automatic messages and the patient's phone. */
@@ -148,15 +148,15 @@ export const howItWorks = {
       {
         when: "48h before",
         title: "Reminder sent",
-        detail: "“See you Thursday at 10:30, Maya. Reply C to confirm.”",
+        detail: "“See you Thursday at 10:30, Ananya. Reply C to confirm.”",
         status: "Sent",
         tone: "blue" as Tone,
         avatar: img("avatar-maya-2.jpg"),
       },
       {
-        when: "Patient replied",
+        when: "Caller replied",
         title: "Appointment confirmed",
-        detail: "Confirmed by text",
+        detail: "Confirmed by SMS",
         status: "Confirmed",
         tone: "green" as Tone,
         avatar: img("avatar-maya-2.jpg"),
@@ -164,7 +164,7 @@ export const howItWorks = {
       {
         when: "Cancellation · 9:00 slot",
         title: "Waitlist filled",
-        detail: "Ana L. booked the open slot in 4 min",
+        detail: "Meera L. booked the open slot in 4 min",
         status: "Filled",
         tone: "violet" as Tone,
         avatar: img("avatar-ana-2.jpg"),
@@ -179,7 +179,7 @@ export const howItWorks = {
       },
     ],
     phone: {
-      sender: "Brightwater Derm",
+      sender: "Aarogya Clinic",
       message: "See you Thu at 10:30. Reply C to confirm.",
       reply: "C",
       confirmation: "You’re confirmed ✓",
@@ -242,25 +242,25 @@ export const features = {
       person: { name: "Dr. Patel", detail: "Tue 10:40 AM", avatar: img("avatar-dr-patel.png") },
       notes: "Visit notes",
     },
-    language: { badge: "ES", quote: "“Hola, ¿en qué le puedo ayudar hoy?”", detail: "Spanish · detected automatically" },
+    language: { badge: "HI", quote: "“नमस्ते, आज मैं आपकी क्या मदद कर सकती हूँ?”", detail: "Hindi · detected automatically" },
     handoff: {
-      person: { name: "Jess · Front desk", detail: "Billing question", avatar: img("avatar-staff.png") },
+      person: { name: "Neha · Front desk", detail: "Billing question", avatar: img("avatar-staff.png") },
       summary: "Summary passed along",
       status: "Ringing",
     },
     calls: {
       title: "Today’s calls",
       rows: [
-        { name: "Maya R. Reschedule", status: "Booked", tone: "blue" as Tone, avatar: img("avatar-call-1.png") },
-        { name: "Daniel K. New patient", status: "Booked", tone: "blue" as Tone, avatar: img("avatar-call-2.png") },
-        { name: "Tom W. Billing", status: "Transferred", tone: "green" as Tone, avatar: img("avatar-call-3.png") },
+        { name: "Ananya R. Reschedule", status: "Booked", tone: "blue" as Tone, avatar: img("avatar-call-1.png") },
+        { name: "Rohan K. New inquiry", status: "Booked", tone: "blue" as Tone, avatar: img("avatar-call-2.png") },
+        { name: "Vikram S. Billing", status: "Transferred", tone: "green" as Tone, avatar: img("avatar-call-3.png") },
       ],
     },
     rules: {
       /** 5 columns × 6 rows: "o" open, "-" taken, "x" cancelled. */
       slots: ["ooooo", "-oooo", "o-ooo", "oxooo", "ooo-o", "ooooo"],
       cancelled: "×",
-      person: { name: "Dr. Kim", detail: "Fri 8:50 AM", avatar: img("avatar-staff.png") },
+      person: { name: "Dr. Deshmukh", detail: "Fri 8:50 AM", avatar: img("avatar-staff.png") },
       badge: "+1 slot filled",
     },
     safety: { quote: "“I’ve had chest pain since this morning”", title: "Nurse line", detail: "Connected now" },
@@ -388,21 +388,21 @@ export const testimonials = {
   },
   items: [
     {
-      quote: "“Our voicemail went quiet in the first week. Patients get booked while they’re still on the phone.”",
-      name: "Dr. Lena Ortiz",
-      role: "Brightwater Dermatology",
+      quote: "“Our voicemail went quiet in the first week. Callers get booked while they’re still on the phone.”",
+      name: "Dr. Kavita Nair",
+      role: "Aarogya Skin Clinic, Bengaluru",
       avatar: img("testimonial-lena-ortiz.jpg"),
     },
     {
-      quote: "“Spanish-speaking families finally reach us on the first try. That alone changed our reviews.”",
-      name: "Rosa Delgado",
-      role: "Practice manager, Sunrise Pediatrics",
+      quote: "“Hindi-speaking families finally reach us on the first try. That alone transformed our reviews.”",
+      name: "Pooja Sharma",
+      role: "Practice manager, Asha Pediatrics",
       avatar: img("testimonial-rosa-delgado.jpg"),
     },
     {
-      quote: "“Two front-desk staff now handle what used to take four. Nobody is burning out at 8am.”",
-      name: "Mark Ellison",
-      role: "Operations lead, Northside Ortho",
+      quote: "“Two front-desk staff now handle what used to take four. Nobody is burning out at 9am.”",
+      name: "Arjun Mehta",
+      role: "Operations lead, Deccan Ortho",
       avatar: img("testimonial-mark-ellison.jpg"),
     },
   ],

@@ -15,18 +15,18 @@ export const bookDemo = {
   description: "A 30-minute call with our team about your hospital, clinic, coaching center or business and where Nirvana helps most.",
   benefits: ["Hear a live call on your own scripts", "See how it books into your EHR", "Get pricing for your locations"],
   logos: {
-    title: "Trusted by clinic teams",
-    /** Sample clinic names shown as text badges – replace them with your customers. */
-    items: ["Brightwater", "Northside Ortho", "Sunrise Peds", "Cedar Family", "Lumen Health", "Oakview", "Harbor Women’s", "Riverbend"],
+    title: "Trusted by teams across India",
+    /** Sample names shown as text badges – replace them with your customers. */
+    items: ["Aarogya", "Deccan Ortho", "Asha Peds", "Shanti Clinic", "Kiran Hospitals", "Surya Dental", "Sahyadri", "Netra Eye"],
   },
   form: {
     title: "Book your demo",
     description: "We’ll reply within one business day.",
     fields: {
-      name: { label: "Full name", placeholder: "Jane Cooper", error: "Please enter your name." },
-      email: { label: "Work email", placeholder: "jane@example.com", error: "Please enter a valid work email." },
-      clinic: { label: "Clinic name", placeholder: "Brightwater Dermatology", error: "Please enter your clinic’s name." },
-      phone: { label: "Phone number", placeholder: "(555) 000-0000", error: "Please enter a valid phone number." },
+      name: { label: "Full name", placeholder: "Sneha Verma", error: "Please enter your name." },
+      email: { label: "Work email", placeholder: "sneha@example.com", error: "Please enter a valid work email." },
+      clinic: { label: "Organization name", placeholder: "Aarogya Skin Clinic", error: "Please enter your organization’s name." },
+      phone: { label: "Phone number", placeholder: "+91 98765 43210", error: "Please enter a valid phone number." },
       locations: {
         label: "Number of locations",
         placeholder: "Select",
