@@ -32,7 +32,7 @@ export const story = {
     "We built Nirvana by Workgrid so teams can spend their time on the people in front of them. It answers every call, books the visit or session, and hands anything sensitive straight to a person.",
   ],
   /** Last paragraph, shown darker and bolder. */
-  highlight: "Today Nirvana by Workgrid answers calls for hospitals, clinics, coaching centers and more in 30+ languages.",
+  highlight: "Nirvana by Workgrid is built for hospitals, clinics, coaching centers and more across India, in 30+ languages.",
   /** Two photos under the text (wide one first). Paths in src/assets/images. */
   photos: [
     { src: "/images/about/story-clinician.png", alt: "Clinician reviewing a tablet in an exam room" },
@@ -75,8 +75,8 @@ export const values = {
 
 export const history = {
   eyebrow: { label: "Our journey", icon: eyebrowIcons.grid, tone: "violet" as const },
-  title: "Company History",
-  description: "From one waiting room to 1,200+ clinics.",
+  title: "Our Journey",
+  description: "Building the AI front desk for India’s hospitals, clinics, coaching centers and more.",
   /** Card shown in the centre when the page loads (0 = first). */
   start: 2,
   /** Seconds between automatic steps (0 turns autoplay off). */
@@ -89,45 +89,33 @@ export const history = {
   /** `progress` = how much of the bar is filled (0–1). */
   milestones: [
     {
-      year: "2023",
+      year: "2024",
       title: "The idea",
-      text: "Our founders spent a week behind a busy dermatology front desk and watched half the calls go to voicemail.",
-      progress: 1 / 7,
-    },
-    {
-      year: "2024",
-      title: "Nirvana is launched",
-      text: "Workgrid started with one goal: answer every call in one ring for hospitals, clinics, coaching centers and more.",
-      progress: 2 / 7,
-    },
-    {
-      year: "2024",
-      title: "First teams go live",
-      text: "Aarogya Skin Clinic switched on Nirvana and cut voicemail to zero in its very first week.",
-      progress: 3 / 7,
+      text: "We saw how many calls go unanswered at busy hospitals, clinics and coaching centers every single day.",
+      progress: 1 / 5,
     },
     {
       year: "2025",
-      title: "Texts and web chat",
-      text: "The same agent began answering patient texts and website chat with one shared set of rules.",
-      progress: 4 / 7,
+      title: "Nirvana is built",
+      text: "Workgrid started building Nirvana — an AI Agent designed to answer every call naturally and book straight into your calendar.",
+      progress: 2 / 5,
     },
     {
       year: "2025",
-      title: "SOC 2 Type II and BAA",
-      text: "We completed our SOC 2 Type II audit and now sign a BAA with every clinic by default.",
-      progress: 5 / 7,
+      title: "Voice, SMS & web chat",
+      text: "One AI Agent across phone calls, texts and website chat with shared rules and instant hand-off to your team.",
+      progress: 3 / 5,
     },
     {
       year: "2026",
       title: "30+ languages",
-      text: "Nirvana detects a caller’s language and switches mid-call, with no transfer needed.",
-      progress: 6 / 7,
+      text: "Nirvana supports English, Hindi and regional languages — switching smoothly mid-call whenever a caller does.",
+      progress: 4 / 5,
     },
     {
       year: "2026",
-      title: "1,200+ organizations",
-      text: "Nirvana by Workgrid now answers calls, texts and inquiries for hospitals, clinics, coaching centers and more.",
+      title: "Ready for early partners",
+      text: "We are now onboarding early hospitals, clinics, coaching centers and growing teams across India.",
       progress: 1,
     },
   ],
