@@ -9,11 +9,11 @@ import { siteConfig } from "@/config/site";
 export const blogPage = {
   seo: {
     title: "Blog",
-    description: "Playbooks, product news and front-desk lessons from clinics running Halden.",
+    description: "Playbooks, product news and front-desk lessons from teams running Nirvana by Workgrid.",
   },
   hero: {
-    title: "The Halden\nblogs",
-    description: "Playbooks, product news and front-desk lessons from clinics running Halden.",
+    title: "The Nirvana\nblogs",
+    description: "Playbooks, product news and front-desk lessons from hospitals, clinics and coaching teams running Nirvana by Workgrid.",
   },
   /**
    * Category tabs. The first one shows every post; the others match the

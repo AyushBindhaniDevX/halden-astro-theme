@@ -15,12 +15,12 @@ export const shieldIcon =
 export const meta = {
   title: "Security",
   description:
-    "Every call, text and record is encrypted, access-controlled and logged. Halden is built for HIPAA from the first ring.",
+    "Every call, text and record is encrypted, access-controlled and logged. Nirvana by Workgrid is built for HIPAA and enterprise security from the first ring.",
 };
 
 export const hero = {
-  title: "Patient data,\nlocked down",
-  description: "Every call, text and record is encrypted, access-controlled and logged. Halden is built for HIPAA from the first ring.",
+  title: "Your data,\nlocked down",
+  description: "Every call, text and record is encrypted, access-controlled and logged. Nirvana by Workgrid is built for privacy from the first ring.",
   cta: { label: "Book a demo", href: siteConfig.cta.href },
   /** Background photo (src/assets/images). */
   image: "/images/security/hero.png",
@@ -48,7 +48,7 @@ export const privacy = {
   eyebrow: { label: "Security", icon: shieldIcon, tone: "white" as const },
   title: "Privacy built into every call. ",
   titleAccent: "Protected from ring to chart.",
-  tabsLabel: "How Halden protects patient data",
+  tabsLabel: "How Nirvana protects your data",
   cta: { label: "Book a Demo", href: siteConfig.cta.href },
   steps: [
     {
@@ -142,8 +142,8 @@ export const faq: FaqContent = {
   },
   items: [
     {
-      question: "Is Halden HIPAA compliant?",
-      answer: "Halden is built to follow HIPAA, and we sign a BAA with every clinic before go-live.",
+      question: "Is Nirvana by Workgrid HIPAA compliant?",
+      answer: "Nirvana is built to follow HIPAA, and we sign a BAA with every healthcare organization before go-live.",
     },
     {
       question: "Where is patient data stored?",
@@ -151,7 +151,7 @@ export const faq: FaqContent = {
         "In secure cloud storage run by vetted sub-processors, each bound by a BAA. Data is encrypted at rest with AES-256 and in transit with TLS 1.3.",
     },
     {
-      question: "Who at Halden can see our data?",
+      question: "Who at Workgrid can see our data?",
       answer: "Only trained, authorised staff, and only what their role needs. Every access is logged and searchable for review.",
     },
     {

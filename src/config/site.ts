@@ -14,8 +14,8 @@ export type NavLink = {
 export type FooterColumn = { title: string; links: NavLink[] };
 
 const year = new Date().getFullYear();
-const name = "Halden";
-const legalName = "Halden Health, Inc.";
+const name = "Nirvana by Workgrid";
+const legalName = "Workgrid";
 
 export const siteConfig = {
   name,
@@ -23,9 +23,9 @@ export const siteConfig = {
   /** Public URL – set `site` in astro.config.mjs (or the SITE_URL env var). */
   url: (import.meta.env.SITE ?? "https://example.com").replace(/\/$/, ""),
   /** Default title for the home page and pages without their own title. */
-  title: "Halden – AI front desk for clinics",
+  title: "Nirvana by Workgrid – AI Agent for hospitals, clinics, coaching & more",
   description:
-    "Halden is an AI front desk for clinics: it answers, triages and books every patient call, text and web chat, then writes it straight into your clinic's systems.",
+    "Nirvana by Workgrid is an AI Agent for your hospital, clinic, coaching center and more: it answers, qualifies and books every call, text and web chat, then updates your systems automatically.",
   email: "hello@example.com",
   locale: "en_US",
 
@@ -108,9 +108,9 @@ export const siteConfig = {
         ],
       },
     ] satisfies FooterColumn[],
-    copyright: `© ${year} ${legalName}`,
+    copyright: `© ${year} ${legalName}. All rights reserved.`,
     /** Template credit in the footer. Remove it or point it at your own studio. */
-    credit: { label: "Template by Wavespace →", href: "https://www.wavespace.agency" },
+    credit: undefined as { label: string; href: string } | undefined,
   },
 
   socials: [

@@ -11,15 +11,15 @@ import { eyebrowIcons } from "@/config/pages/shared";
 export const meta = {
   title: "About",
   description:
-    "Halden is the AI agent that answers every patient call, text and referral, so clinic teams spend their day with patients instead of on hold.",
+    "Nirvana by Workgrid is the AI Agent for hospitals, clinics, coaching centers and more — answering every call, text and booking so teams can focus on people.",
 };
 
 export const hero = {
   /** Two-tone heading: first part grey, second part dark (each part on its own line on wide screens). */
-  titleMuted: "The front-desk partner",
-  title: "for busy clinics",
+  titleMuted: "The AI Agent",
+  title: "for hospitals, clinics & more",
   description:
-    "Halden is the AI agent that answers every patient call, text and referral, so clinic teams spend their day with patients instead of on hold.",
+    "Nirvana by Workgrid answers every call, text and inquiry for your hospital, clinic, coaching center or business — so your team spends their day with people instead of on hold.",
   primary: { label: "Book a demo", href: siteConfig.cta.href },
   /** "Live Demo" button: the hosted dashboard demo (src/config/site.ts), opens in a new tab. */
   secondary: siteConfig.liveDemo,
@@ -28,11 +28,11 @@ export const hero = {
 export const story = {
   eyebrow: { label: "Our story", icon: eyebrowIcons.question, tone: "lime" as const },
   paragraphs: [
-    "In 2024 our founders spent a week behind the front desk of a busy dermatology clinic. The staff were kind, fast and completely overloaded. Half the calls went to voicemail.",
-    "We built Halden so clinic teams can spend their time on the patients in front of them. It answers every call, books the visit and writes it into the chart, then hands anything sensitive straight to a person.",
+    "In 2024 our founders spent a week behind busy front desks — from clinics to coaching centers. The staff were kind, fast and completely overloaded. Half the calls went to voicemail.",
+    "We built Nirvana by Workgrid so teams can spend their time on the people in front of them. It answers every call, books the visit or session, and hands anything sensitive straight to a person.",
   ],
   /** Last paragraph, shown darker and bolder. */
-  highlight: "Today Halden answers calls for clinics across the US, in more than 30 languages.",
+  highlight: "Today Nirvana by Workgrid answers calls for hospitals, clinics, coaching centers and more in 30+ languages.",
   /** Two photos under the text (wide one first). Paths in src/assets/images. */
   photos: [
     { src: "/images/about/story-clinician.png", alt: "Clinician reviewing a tablet in an exam room" },
@@ -54,7 +54,7 @@ export const values = {
     },
     {
       title: "Staff stay in charge",
-      text: "Halden handles the routine. Your team owns the rest.",
+      text: "Nirvana handles the routine. Your team owns the rest.",
       tile: "#d1c3fb",
       icon: "M14 33c0-4 3-7 7-7s7 3 7 7m0-17.7c1.8.5 3 2 3 3.7s-1.2 3.2-3 3.7m2 3.6c2.4.9 4 3.4 4 6.7M21 23a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z",
     },
@@ -96,14 +96,14 @@ export const history = {
     },
     {
       year: "2024",
-      title: "Halden is founded",
-      text: "We started in San Francisco with a seed round and one goal: answer every patient call in one ring.",
+      title: "Nirvana is launched",
+      text: "Workgrid started with one goal: answer every call in one ring for hospitals, clinics, coaching centers and more.",
       progress: 2 / 7,
     },
     {
       year: "2024",
-      title: "First clinic goes live",
-      text: "Brightwater Dermatology switched on Halden and cut voicemail to zero in its very first week.",
+      title: "First teams go live",
+      text: "Brightwater Dermatology switched on Nirvana and cut voicemail to zero in its very first week.",
       progress: 3 / 7,
     },
     {
@@ -121,13 +121,13 @@ export const history = {
     {
       year: "2026",
       title: "30+ languages",
-      text: "Halden detects a caller’s language and switches mid-call, with no transfer needed.",
+      text: "Nirvana detects a caller’s language and switches mid-call, with no transfer needed.",
       progress: 6 / 7,
     },
     {
       year: "2026",
-      title: "1,200+ clinics",
-      text: "Halden now answers calls, texts and referrals for more than 1,200 clinics across the US.",
+      title: "1,200+ organizations",
+      text: "Nirvana by Workgrid now answers calls, texts and inquiries for hospitals, clinics, coaching centers and more.",
       progress: 1,
     },
   ],
@@ -155,7 +155,7 @@ export const trustedBy = {
 
 export const press = {
   eyebrow: { label: "News & press", icon: eyebrowIcons.grid, tone: "violet" as const },
-  title: "Halden in the news",
+  title: "Nirvana in the news",
   viewAll: { label: "View all", href: "/blog" },
   /** Posts per page and the most pages shown in the pagination. */
   perPage: 3,

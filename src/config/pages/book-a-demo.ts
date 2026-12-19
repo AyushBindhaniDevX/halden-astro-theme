@@ -8,11 +8,11 @@
 export const bookDemo = {
   seo: {
     title: "Book a demo",
-    description: "Book a 30-minute call with the Halden team and hear the AI front desk answer a live call with your clinic’s own scripts.",
+    description: "Book a 30-minute call with the Nirvana by Workgrid team and hear our AI Agent answer a live call with your own scripts.",
   },
-  title: "See Halden answer\n",
+  title: "See Nirvana answer\n",
   titleMuted: "your phones",
-  description: "A 30-minute call with our team about your clinic and where Halden helps most.",
+  description: "A 30-minute call with our team about your hospital, clinic, coaching center or business and where Nirvana helps most.",
   benefits: ["Hear a live call on your own scripts", "See how it books into your EHR", "Get pricing for your locations"],
   logos: {
     title: "Trusted by clinic teams",

@@ -19,16 +19,16 @@ const img = (file: string) => `/images/platform/${file}`;
 export const meta = {
   title: "Platform",
   description:
-    "Halden answers calls, texts and referral faxes, books straight into your EHR and follows up, in your clinic’s voice and by your rules.",
+    "Nirvana by Workgrid answers calls, texts and inquiries for hospitals, clinics, coaching centers and more — booking straight into your systems and following up automatically.",
 };
 
 /* ------------------------------------------------------------------ Hero */
 
 export const hero = {
   /** Use "\n" for the line break from the design. */
-  title: "One agent for every\nfront-desk job",
+  title: "One AI Agent for every\nfront-desk job",
   description:
-    "Halden answers calls, texts and referral faxes, books straight into your EHR and follows up, in your clinic’s voice and by your rules.",
+    "Nirvana by Workgrid answers calls, texts and inquiries for your hospital, clinic, coaching center and more — in your voice and by your rules.",
   cta: { label: "Book a demo", href: siteConfig.cta.href },
   image: img("hero-front-desk.png"),
 };
@@ -56,7 +56,7 @@ export const howItWorks = {
       "Your phones ring faster than your team can answer, and every missed call can mean a lost patient. Start with one job, or turn on all four.",
   },
   /** Accessible name of the job tabs. */
-  tabsLabel: "Halden jobs",
+  tabsLabel: "Nirvana jobs",
   /** Pill in the top right corner of every panel. */
   status: "Live today",
   jobs: [
@@ -65,15 +65,15 @@ export const howItWorks = {
       number: "01",
       label: "Answer",
       title: "Every call picked up.",
-      description: "Halden answers calls, texts and website chats right away, day or night, in the patient’s own language.",
+      description: "Nirvana answers calls, texts and website chats right away, day or night, in the caller’s own language.",
     },
     {
       id: "schedule",
       number: "02",
       label: "Schedule",
-      title: "Booked straight into your EHR.",
+      title: "Booked straight into your system.",
       description:
-        "Halden finds the right provider, visit type and open slot, then books it while the patient is still on the line.",
+        "Nirvana finds the right person, service type and open slot, then books it while the caller is still on the line.",
     },
     {
       id: "verify",
@@ -276,7 +276,7 @@ export const integrations = {
     eyebrow: { label: "Integrations", icon: gridIcon, tone: "violet" as const },
     title: "Works with the systems\n",
     titleMuted: "you already run",
-    description: "Halden reads and writes to your scheduling, records and messaging tools, so nothing gets copied by hand.",
+    description: "Nirvana reads and writes to your scheduling, records and messaging tools, so nothing gets copied by hand.",
   },
   /** Accessible name of the logo list. */
   listLabel: "Supported integrations",
@@ -328,7 +328,7 @@ export const setup = {
       number: "03",
       when: "Day 14",
       title: "Go live, then improve",
-      description: "Halden starts answering. Weekly reviews keep it sharp as your clinic changes.",
+      description: "Nirvana starts answering. Weekly reviews keep it sharp as your organization changes.",
     },
   ],
 };
@@ -349,7 +349,7 @@ export const channels = {
     eyebrow: { label: "Channels", icon: gridIcon, tone: "violet" as const },
     title: "One agent,\n",
     titleMuted: "every channel",
-    description: "Patients reach you however they like. Halden answers all of it with the same rules and the same voice.",
+    description: "Callers reach you however they like. Nirvana answers all of it with the same rules and the same voice.",
   },
   items: [
     {
@@ -415,22 +415,22 @@ export const faq: FaqContent = {
     eyebrow: { label: "FAQ", icon: eyebrowIcons.question, tone: "lime" },
     title: "Platform\n",
     titleMuted: "questions",
-    description: "How Halden fits into your clinic, your systems and your team.",
+    description: "How Nirvana by Workgrid fits into your hospital, clinic, coaching center or team.",
   },
   items: [
     {
-      question: "How does Halden learn our clinic?",
+      question: "How does Nirvana learn our organization?",
       answer: "We load your hours, providers, visit types and rules during setup. You approve every script before it goes live.",
     },
     {
-      question: "Can it book directly into our EHR?",
+      question: "Can it book directly into our calendar or EHR?",
       answer:
-        "Yes. Halden books new and returning patients straight into your EHR and writes every call note to the patient record.",
+        "Yes. Nirvana books new and returning callers straight into your system and writes every call note automatically.",
     },
     {
       question: "What happens with calls it can’t handle?",
       answer:
-        "Billing questions, upset callers and medical questions go straight to your staff with a summary. Urgent calls go to your nurse line or 911.",
+        "Billing questions, upset callers and specialist questions go straight to your staff with a summary. Urgent calls go to your nurse line or emergency services.",
     },
     {
       question: "Does it handle texts and web chat too?",
@@ -438,11 +438,11 @@ export const faq: FaqContent = {
     },
     {
       question: "How many languages does it speak?",
-      answer: "More than 30. Halden detects a caller’s language and switches mid-call, with no transfer needed.",
+      answer: "More than 30. Nirvana detects a caller’s language and switches mid-call, with no transfer needed.",
     },
     {
       question: "Can we change scripts later?",
-      answer: "Yes. Update hours, rules and scripts any time. Weekly reviews keep Halden sharp as your clinic changes.",
+      answer: "Yes. Update hours, rules and scripts any time. Weekly reviews keep Nirvana sharp as your team changes.",
     },
   ],
 };

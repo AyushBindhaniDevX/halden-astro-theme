@@ -23,11 +23,11 @@ const flowIcons = {
 
 export const hero = {
   /** The heading is split in two lines; the animated waveform sits between "titleStart" and "titleEnd". */
-  titleStart: "Patient calls",
+  titleStart: "Every call",
   titleEnd: "handled",
-  titleLine2: "without the hold music",
+  titleLine2: "for clinics, coaching & more",
   description:
-    "Halden is a new kind of front desk: an AI agent that answers, triages and books every patient request, then writes it straight into your clinic's systems.",
+    "Nirvana by Workgrid is an AI Agent for your hospital, clinic, coaching center and more — it answers, qualifies and books every request, then updates your systems automatically.",
   primary: { label: "Book a demo", href: siteConfig.cta.href },
   secondary: siteConfig.liveDemo,
   /** Background photo (src/assets/images). */
@@ -35,7 +35,7 @@ export const hero = {
 
   /** The flow diagram under the buttons (desktop and tablet). */
   flow: {
-    label: "How Halden handles a patient request",
+    label: "How Nirvana by Workgrid handles every request",
     note: "Most requests resolved\nin a single call",
     inputs: [
       { label: "Phone calls", icon: flowIcons.phone },
@@ -44,16 +44,16 @@ export const hero = {
     ],
     steps: [
       { label: "Understand & triage", icon: flowIcons.plusCircle },
-      { label: "Book in your EHR", icon: flowIcons.calendar },
+      { label: "Book in your system", icon: flowIcons.calendar },
       { label: "Confirm & follow up", icon: flowIcons.check },
     ],
     outputs: [
       { label: "Your schedule", icon: flowIcons.calendar },
-      { label: "Patient chart", icon: flowIcons.chart },
+      { label: "CRM & records", icon: flowIcons.chart },
       { label: "Team inbox", icon: flowIcons.inbox },
     ],
     call: {
-      name: "Halden",
+      name: "Nirvana",
       status: "Calling Maya R. reminder",
       live: "LIVE",
       message: "Hi Maya, your visit with Dr. Patel is tomorrow at 10:40. Want to keep it?",
@@ -105,13 +105,13 @@ export const resolved = {
 /** "Results" band: testimonial + four numbers on the blue gradient. */
 export const results = {
   eyebrow: { label: "Results", icon: eyebrowIcons.hourglass, tone: "white" as const },
-  title: "Clinics hear the difference\n",
-  titleMuted: "from the first week",
+  title: "Hospitals, clinics & teams\n",
+  titleMuted: "hear the difference week one",
   quote: {
     /** The quote is split in three parts; `highlight` is shown in light blue. */
-    before: "“In our first month Halden ",
+    before: "“In our first month Nirvana ",
     highlight: "answered 4,200 calls and booked 610 visits",
-    after: " that would have gone straight to voicemail. My front desk finally gets to look up from the phone.”",
+    after: " that would have gone straight to voicemail. My front desk finally gets to focus on people.”",
     name: "Dr. Lena Ortiz",
     role: "Practice owner, Brightwater Dermatology",
     image: "/images/home/dr-lena-ortiz.png",
@@ -137,19 +137,19 @@ export const jobs = {
   description:
     "Your phones ring faster than your team can answer, and every missed call can mean a lost patient. Start with one job, or turn on all four.",
   live: "Live today",
-  tabsLabel: "Halden jobs",
+  tabsLabel: "Nirvana jobs",
   items: [
     {
       id: "answer",
       label: "Answer",
       title: "Every call picked up.",
-      description: "Halden answers calls, texts and website chats right away, day or night, in the patient’s own language.",
+      description: "Nirvana answers calls, texts and website chats right away, day or night, in the caller’s own language.",
     },
     {
       id: "schedule",
       label: "Schedule",
-      title: "Booked straight into your EHR.",
-      description: "Halden finds the right provider, visit type and open slot, then books it while the patient is still on the line.",
+      title: "Booked straight into your system.",
+      description: "Nirvana finds the right person, service type and open slot, then books it while the caller is still on the line.",
     },
     {
       id: "verify",
@@ -231,8 +231,8 @@ export const platform = {
     icon: "M8.87 8.87h4.1v4.1h-4.1v-4.1Zm6.15 0h4.1v4.1h-4.1v-4.1Zm-6.15 6.15h4.1v4.1h-4.1v-4.1Zm6.15 0h4.1v4.1h-4.1v-4.1Z",
     tone: "violet" as const,
   },
-  title: "Built for how clinics work",
-  description: "Take everyday tasks off the front desk so your team can focus on the patients in front of them.",
+  title: "Built for how busy teams work",
+  description: "Whether you run a hospital, clinic, coaching center or growing business, take everyday calls off the front desk.",
   /** Card order = grid order (left to right, top to bottom). */
   cards: {
     records: {
@@ -290,7 +290,7 @@ export const security = {
   },
   title: "Privacy built into every call.\n",
   titleAccent: "Protected from ring to chart.",
-  tabsLabel: "How Halden protects patient data",
+  tabsLabel: "How Nirvana protects your data",
   cta: { label: "Book a Demo", href: siteConfig.cta.href },
   steps: [
     {
@@ -364,32 +364,32 @@ export const faq: FaqContent = {
     eyebrow: { label: "FAQ", icon: eyebrowIcons.question, tone: "lime" },
     title: "Frequently asked\n",
     titleMuted: "questions",
-    description: "Straight answers about setup, safety and how Halden works with your team.",
+    description: "Straight answers about setup, safety and how Nirvana by Workgrid works with your team.",
   },
   items: [
     {
-      question: "Will patients know they're talking to AI?",
-      answer: "Yes. Halden says it's the clinic's virtual assistant, and patients can ask for a person at any time.",
+      question: "Will callers know they're talking to AI?",
+      answer: "Yes. Nirvana says it's your virtual assistant, and callers can ask for a person at any time.",
     },
     {
-      question: "Does Halden give medical advice?",
-      answer: "No. Halden never gives medical advice. Urgent calls go straight to your nurse line or 911.",
+      question: "Does Nirvana give medical advice?",
+      answer: "No. Nirvana never gives medical advice. Urgent calls go straight to your nurse line or emergency services.",
     },
     {
       question: "Which systems does it work with?",
-      answer: "Halden syncs every booking and call note straight to your patient records, so your schedule and charts stay up to date.",
+      answer: "Nirvana syncs every booking and call note straight to your records and calendar, so your team stays up to date.",
     },
     {
       question: "Is it HIPAA compliant?",
-      answer: "Calls, texts and records are encrypted while they move and while they rest, and a BAA is signed with every clinic before go-live.",
+      answer: "Calls, texts and records are encrypted while they move and while they rest, and a BAA is signed with every healthcare team before go-live.",
     },
     {
       question: "How long does setup take?",
-      answer: "Most clinics start with one job, like answering calls, and turn on more when they're ready.",
+      answer: "Most hospitals, clinics and coaching centers start with one job, like answering calls, and turn on more when they're ready.",
     },
     {
-      question: "What if Halden can't help a caller?",
-      answer: "Billing questions, upset callers and medical questions go straight to your staff, and patients can ask for a person at any time.",
+      question: "What if Nirvana can't help a caller?",
+      answer: "Billing questions, upset callers and specialist questions go straight to your staff, and callers can ask for a person at any time.",
     },
   ],
 };

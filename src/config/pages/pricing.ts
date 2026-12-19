@@ -28,12 +28,12 @@ const includedIcons = {
 
 export const meta = {
   title: "Pricing",
-  description: "One flat monthly price per clinic location. No per-minute fees, no setup charge, cancel any time.",
+  description: "One flat monthly price per location for hospitals, clinics, coaching centers and more. No per-minute fees, no setup charge, cancel any time.",
 };
 
 export const hero = {
   title: "Simple pricing\nper location",
-  description: "One flat monthly price per clinic location. No per-minute fees, no setup charge, cancel any time.",
+  description: "One flat monthly price per location for hospitals, clinics, coaching centers and more. No per-minute fees, no setup charge, cancel any time.",
   cta: { label: "Book a demo", href: siteConfig.cta.href },
   /** Background photo (src/assets/images). */
   image: "/images/pricing/hero.png",

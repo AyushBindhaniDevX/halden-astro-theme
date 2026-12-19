@@ -1,16 +1,13 @@
 ---
-import { markPaths } from "./mock";
+import LogoMark from "@/components/ui/LogoMark.astro";
 
 interface Props {
   class?: string;
-  /** Stroke width on the 24px grid. */
+  /** Unused; kept for compatibility. */
   stroke?: number;
 }
-/** Halden "H" mark used inside the mockup tiles (no dot). Uses currentColor. */
-const { class: className = "size-6", stroke = 1.48 } = Astro.props;
+/** Nirvana by Workgrid logo mark used inside the mockup tiles. */
+const { class: className = "h-6 w-auto" } = Astro.props;
 ---
 
-<svg class={className} viewBox="0 0 24 24" fill="none" aria-hidden="true">
-  <path d={markPaths.circle} stroke="currentColor" stroke-width={stroke}></path>
-  <path d={markPaths.h} stroke="currentColor" stroke-width={stroke} stroke-linecap="round"></path>
-</svg>
+<LogoMark class={className} />

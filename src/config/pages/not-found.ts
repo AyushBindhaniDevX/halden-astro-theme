@@ -10,7 +10,7 @@ export const notFound = {
   },
   code: "404",
   title: "This page missed its appointment",
-  description: "The link may be old or the page has moved. Halden still answers every call, though.",
+  description: "The link may be old or the page has moved. Nirvana by Workgrid still answers every call, though.",
   primary: { label: "Back to home", href: "/" },
   secondary: { label: siteConfig.cta.label, href: siteConfig.cta.href },
 };

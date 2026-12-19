@@ -23,8 +23,8 @@ export const playIcon = {
 
 export const ctaBand = {
   eyebrow: { label: "Get started", icon: eyebrowIcons.hourglass, tone: "mint" as const },
-  title: "Hear Halden answer\nyour clinic’s phone.",
-  description: "Book a 30-minute demo and we'll show you a live call set up with your clinic's own rules.",
+  title: "Hear Nirvana answer\nyour front-desk phone.",
+  description: "Book a 30-minute demo and we'll show you a live AI Agent set up for your hospital, clinic, coaching center or business.",
   primary: { label: "Book a demo", href: siteConfig.cta.href },
   secondary: siteConfig.liveDemo,
   /** Background photo in src/assets/images. */
