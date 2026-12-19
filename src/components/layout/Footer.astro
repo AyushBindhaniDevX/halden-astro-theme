@@ -1,5 +1,4 @@
 ---
-import LogoMark from "@/components/ui/LogoMark.astro";
 import { siteConfig } from "@/config/site";
 import { isExternal } from "@/lib/utils";
 
@@ -33,14 +32,10 @@ const linkClass = "flex w-fit min-h-11 items-center text-[17px] leading-[22px] t
   <!-- Big wordmark with soft coloured "hills" (blurred ellipses) -->
   <div class="relative mt-10 h-[calc(min(20.83vw,300px)+190px)] lg:mt-0 lg:h-[470px]">
     <div
-      class="absolute top-[30px] left-1/2 flex -translate-x-1/2 items-center gap-[0.14em] text-[min(17vw,240px)] leading-none lg:top-[76px]"
+      class="absolute top-[30px] left-1/2 flex -translate-x-1/2 items-center text-[min(22vw,300px)] leading-none lg:top-[70px]"
       aria-hidden="true"
     >
-      <LogoMark class="h-[0.55em] w-auto shrink-0" />
-      <span class="flex flex-col leading-none">
-        <span class="font-medium tracking-[-0.05em] text-ink-2">Nirvana</span>
-        <span class="mt-[0.06em] self-end text-[0.12em] font-medium tracking-[0.02em] text-muted">by Workgrid</span>
-      </span>
+      <span class="font-medium tracking-[-0.05em] text-ink-2">Nirvana</span>
     </div>
     <div class="pointer-events-none absolute inset-0" aria-hidden="true">
       <span class="absolute top-[64%] left-[-14%] h-[260px] w-[62%] rounded-full bg-mint-tint/95 blur-[80px]"></span>
