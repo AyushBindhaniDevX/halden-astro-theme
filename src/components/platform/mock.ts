@@ -22,9 +22,3 @@ export const pillTone: Record<Tone, string> = {
   grey: "bg-[#f3f4f6] text-[#3f464d]",
   sky: "bg-[#c8defb] text-ink-2",
 };
-
-/** Halden mark without the dot (24×24 grid). */
-export const markPaths = {
-  circle: "M22.615 12c0 5.863-4.752 10.616-10.615 10.616S1.385 17.863 1.385 12 6.137 1.385 12 1.385 22.615 6.137 22.615 12Z",
-  h: "M7.846 6.923v10.154M16.154 6.923v10.154M7.846 12h8.308",
-};
